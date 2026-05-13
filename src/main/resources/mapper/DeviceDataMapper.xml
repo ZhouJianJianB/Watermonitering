@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.watermonitoring.mapper.DeviceDataMapper">
+
+    <select id="querytimedevicedata" resultType="com.watermonitoring.entity.DeviceData">
+        select * from watermonitoring.device_data where uploadtime between #{starttime} and #{endtime} and id=#{id}
+    </select>
+</mapper>
